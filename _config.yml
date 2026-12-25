@@ -1,0 +1,3 @@
+# Publish the public-only Fleet API verification file.
+include:
+  - .well-known
